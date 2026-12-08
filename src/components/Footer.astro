@@ -1,0 +1,152 @@
+---
+// Footer.astro · Pie de página
+const anio = new Date().getFullYear();
+---
+
+
+<footer class="pie">
+
+  <div class="contenido-pie">
+
+    <!-- INFORMACIÓN DE LA TIENDA -->
+    <div class="marca-pie">
+      <h2>Tienda <span>Austro</span></h2>
+      <p>Tradición, cultura y artesanía del Austro ecuatoriano.</p>
+    </div>
+
+    <!-- INFORMACIÓN DE ENVÍOS -->
+    <div class="informacion-pie">
+      <p>
+        <span class="icono">✦</span>
+        Precios en dólares
+      </p>
+
+      <p>
+        <span class="icono">✦</span>
+        IVA 15 % incluido
+      </p>
+
+      <p>
+        <span class="icono">✦</span>
+        Envíos dentro de Cuenca
+      </p>
+    </div>
+
+  </div>
+
+  <!-- DERECHOS RESERVADOS -->
+  <div class="inferior-pie">
+    <p>
+      &copy; {anio} <strong>Tienda Austro</strong>
+      · Proyecto académico de Diseño Web
+      · ITSP Sudamericano
+    </p>
+    <span>Hecho con dedicación en Ecuador ♥</span>
+    
+  </div>
+
+</footer>
+
+<style>
+  .pie {
+    background: #292622;
+    color: #f5eee6;
+    padding: 35px 8% 18px;
+    margin-top: 30px;
+    border-top: 4px solid #b94e32;
+  }
+
+  .contenido-pie {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 25px;
+  }
+
+  /* MARCA */
+  .marca-pie h2 {
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    color: #fff9f0;
+  }
+
+  .marca-pie h2 span {
+    color: #d87955;
+  }
+
+  .marca-pie p {
+    font-size: 13px;
+    color: #c9bdb0;
+    line-height: 1.6;
+  }
+
+  /* INFORMACIÓN */
+  .informacion-pie {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .informacion-pie p {
+    font-size: 13px;
+    color: #e8ded4;
+    transition: 0.3s;
+  }
+
+  .informacion-pie p:hover {
+    color: #e6a16b;
+    transform: translateX(5px);
+  }
+
+  .icono {
+    color: #d87955;
+    margin-right: 8px;
+  }
+
+  /* PARTE INFERIOR */
+  .inferior-pie {
+    max-width: 1100px;
+    margin: auto;
+    border-top: 1px solid #51483f;
+    padding-top: 18px;
+    text-align: center;
+  }
+
+  .inferior-pie p {
+    font-size: 11px;
+    color: #c9bdb0;
+    line-height: 1.8;
+  }
+
+  .inferior-pie strong {
+    color: #e6a16b;
+  }
+
+  .inferior-pie span {
+    display: block;
+    color: #b9a99a;
+    font-size: 11px;
+    margin-top: 8px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    .contenido-pie {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 25px;
+    }
+
+    .pie {
+      padding: 30px 22px 18px;
+    }
+
+    .inferior-pie p {
+      font-size: 10px;
+    }
+  }
+</style>

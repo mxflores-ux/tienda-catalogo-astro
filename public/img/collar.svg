@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f4eaf0"/><stop offset="1" stop-color="#e5d6df"/></linearGradient><radialGradient id="stone"><stop stop-color="#e8c6a0"/><stop offset=".7" stop-color="#a66d53"/><stop offset="1" stop-color="#714635"/></radialGradient></defs>
+<rect width="600" height="420" rx="24" fill="url(#bg)"/>
+<path d="M165 90 Q300 355 435 90" fill="none" stroke="#b58b52" stroke-width="8" stroke-linecap="round"/>
+<g fill="#d8b16f" stroke="#916a3c" stroke-width="3"><circle cx="188" cy="145" r="12"/><circle cx="215" cy="193" r="12"/><circle cx="249" cy="232" r="12"/><circle cx="300" cy="250" r="12"/><circle cx="351" cy="232" r="12"/><circle cx="385" cy="193" r="12"/><circle cx="412" cy="145" r="12"/></g>
+<path d="M300 250 L300 274" stroke="#a77a43" stroke-width="7"/><path d="M300 270 C270 290 267 326 300 345 C333 326 330 290 300 270Z" fill="url(#stone)" stroke="#714635" stroke-width="6"/>
+<path d="M287 294 Q300 282 313 294" fill="none" stroke="#f1d4b0" stroke-width="5" stroke-linecap="round" opacity=".8"/><circle cx="300" cy="300" r="5" fill="#f4dfc6"/>
+<text x="300" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#68452e" letter-spacing="3">PIEDRAS NATURALES</text></svg>

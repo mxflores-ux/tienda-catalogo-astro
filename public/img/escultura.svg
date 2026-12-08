@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f7ead7"/><stop offset="1" stop-color="#ead2b2"/></linearGradient><linearGradient id="wood" x2="1" y2="1"><stop stop-color="#b87943"/><stop offset=".5" stop-color="#8d512d"/><stop offset="1" stop-color="#60391f"/></linearGradient></defs>
+<rect width="600" height="420" rx="24" fill="url(#bg)"/><ellipse cx="300" cy="354" rx="135" ry="20" fill="#9a7657" opacity=".22"/>
+<path d="M222 338 Q235 315 251 310 L258 270 Q235 248 239 211 Q243 177 270 159 Q266 130 286 105 Q300 86 314 105 Q334 130 330 159 Q357 177 361 211 Q365 248 342 270 L349 310 Q365 315 378 338Z" fill="url(#wood)" stroke="#60391f" stroke-width="7"/>
+<path d="M270 159 Q300 174 330 159 M260 207 Q300 225 340 207 M258 270 Q300 289 342 270" fill="none" stroke="#e0ad72" stroke-width="6" stroke-linecap="round"/>
+<path d="M278 193 l10 4 M312 197 l10 -4 M286 235 q14 12 28 0" fill="none" stroke="#4b2c1b" stroke-width="7" stroke-linecap="round"/>
+<path d="M286 108 Q300 121 314 108 M252 312 Q300 326 348 312" fill="none" stroke="#d79a5e" stroke-width="5"/>
+<text x="300" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#68452e" letter-spacing="3">TALLADO ARTESANAL</text></svg>

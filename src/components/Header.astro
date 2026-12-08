@@ -1,0 +1,144 @@
+---
+// Header.astro · Encabezado con logo y menú de navegación
+const rutaActual = Astro.url.pathname.replace(/(.)\/$/, "$1");
+
+const enlaces = [
+  { texto: "Inicio", href: "/" },
+  { texto: "Productos", href: "/productos" },
+];
+---
+
+<header class="encabezado">
+  <div class="barra">
+    <a class="marca" href="/">
+      <img src="/favicon.svg" alt="" width="36" height="36" />
+      <span>Tienda Austro</span>
+    </a>
+
+    <nav aria-label="Principal">
+      <ul class="menu">
+        {
+          enlaces.map((enlace) => {
+            const esActivo = rutaActual === enlace.href;
+            return (
+              <li>
+                <a
+                  href={enlace.href}
+                  class={esActivo ? "activo" : ""}
+                  aria-current={esActivo ? "page" : undefined}
+                >
+                  {enlace.texto}
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  /* ENCABEZADO PRINCIPAL */
+  .encabezado {
+    background: #292622;
+    width: 100%;
+    padding: 12px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .barra {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* LOGO Y NOMBRE DE LA TIENDA */
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #fff9f0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+  }
+
+  .marca img {
+    display: block;
+    border-radius: 8px;
+    transition: transform 0.4s ease;
+  }
+
+  .marca:hover img {
+    transform: rotate(-10deg) scale(1.1);
+  }
+
+  .marca:hover {
+    color: #e6a16b;
+  }
+
+  /* MENÚ DE NAVEGACIÓN */
+  .menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .menu a {
+    display: inline-block;
+    text-decoration: none;
+    color: #f5eee6;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+  }
+
+  /* EFECTO AL PASAR EL MOUSE */
+  .menu a:hover {
+    background: #75402e;
+    color: #ffffff;
+    transform: translateY(-2px);
+  }
+
+  /* PÁGINA ACTIVA */
+  .menu a.activo {
+    background: #b94e32;
+    color: #ffffff;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.19);
+  }
+
+  .menu a.activo:hover {
+    background: #d16643;
+  }
+
+  /* ADAPTACIÓN A CELULARES */
+  @media (max-width: 500px) {
+    .barra {
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .marca {
+      font-size: 20px;
+    }
+
+    .menu {
+      gap: 8px;
+    }
+
+    .menu a {
+      padding: 9px 17px;
+    }
+  }
+</style>
