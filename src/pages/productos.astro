@@ -1,116 +1,15 @@
+---
+// productos.astro · Catálogo completo → ruta "/productos"
+import Layout from "../layouts/Layout.astro";
+import ProductCard from "../components/ProductCard.astro";
+import { productos } from "../data/productos.js";
+---
 
-<!-- FORMULARIO PARA AGREGAR PRODUCTOS -->
+<Layout titulo="Productos" descripcion="Catálogo completo de artesanías de Tienda Austro">
+  <h1>Catálogo</h1>
+  <p class="contador">Mostrando {productos.length} productos</p>
 
-<section class="agregar-productos">
-  <h2>Agregar nuevo producto</h2>
-
-  <form id="formProducto">
-
-    <input
-      type="text"
-      id="nombreProducto"
-      placeholder="Nombre del producto"
-      required
-    />
-
-    <select id="categoriaProducto" required>
-      <option value="">Selecciona una categoría</option>
-      <option value="Sombreros">Sombreros</option>
-      <option value="Cerámica">Cerámica</option>
-      <option value="Joyería">Joyería</option>
-      <option value="Textiles">Textiles</option>
-      <option value="Accesorios">Accesorios</option>
-    </select>
-
-    <textarea
-      id="descripcionProducto"
-      placeholder="Descripción del producto"
-      required
-    ></textarea>
-
-    <input
-      type="number"
-      id="precioProducto"
-      placeholder="Precio en dólares"
-      min="0.01"
-      step="0.01"
-      required
-    />
-
-    <select id="iconoProducto">
-      <option value="🛍️">Bolsa</option>
-      <option value="👒">Sombrero</option>
-      <option value="🏺">Cerámica</option>
-      <option value="💍">Joyería</option>
-      <option value="🧣">Textiles</option>
-      <option value="☕">Taza</option>
-      <option value="👜">Bolso</option>
-    </select>
-
-    <button type="submit">+ Agregar producto</button>
-
-
-  </form>
-</section>
-<style>
-/* FORMULARIO DE NUEVOS PRODUCTOS */
-
-.agregar-productos {
-  background: white;
-  padding: 25px;
-  margin-bottom: 30px;
-  border-radius: 13px;
-  box-shadow: 0 4px 12px #00000010;
-}
-
-.agregar-productos h2 {
-  color: #292622;
-  font-size: 20px;
-  margin-bottom: 20px;
-}
-
-#formProducto {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-
-#formProducto input,
-#formProducto select,
-#formProducto textarea {
-  padding: 12px;
-  border: 1px solid #ddd;
-  border-radius: 7px;
-  font-size: 14px;
-  width: 100%;
-}
-
-#formProducto textarea {
-  grid-column: span 2;
-}
-
-#formProducto button {
-  background: #b94e32;
-  color: white;
-  border: none;
-  padding: 13px;
-  border-radius: 20px;
-  cursor: pointer;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-#formProducto button:hover {
-  background: #873820;
-}
-
-@media(max-width: 500px) {
-  #formProducto {
-    grid-template-columns: 1fr;
-  }
-
-  #formProducto textarea {
-    grid-column: span 1;
-  }
-}
-</style>
+  <div class="grilla">
+    {productos.map((producto) => <ProductCard {...producto} />)}
+  </div>
+</Layout>
