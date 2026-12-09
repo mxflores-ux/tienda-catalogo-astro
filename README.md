@@ -1,3 +1,6 @@
+# Mauricio Flores
+![image alt](https://github.com/mxflores-ux/tienda-catalogo-astro/blob/13dc00be18e0f04f5409bb2239cb1fd2d37289bf/Sin%20t%C3%ADtulo.jpg)
+
 # Astro Starter Kit: Basics
 
 ```sh
